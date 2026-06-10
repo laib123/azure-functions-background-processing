@@ -1,0 +1,16 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "DefaultEndpointsProtocol=https;AccountName=YOUR_ACCOUNT;AccountKey=YOUR_KEY;EndpointSuffix=core.windows.net",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AZURE_STORAGE_CONNECTION_STRING": "DefaultEndpointsProtocol=https;AccountName=YOUR_ACCOUNT;AccountKey=YOUR_KEY;EndpointSuffix=core.windows.net",
+    "SOURCE_CONTAINER": "uploads",
+    "PROCESSED_CONTAINER": "processed",
+    "REPORTS_CONTAINER": "reports",
+    "MONGODB_URI": "mongodb+srv://YOUR_USER:YOUR_PASS@YOUR_CLUSTER.mongodb.net/",
+    "MONGODB_DB": "analytics",
+    "POSTGRES_DSN": "postgresql://YOUR_USER:YOUR_PASS@YOUR_HOST:5432/YOUR_DB",
+    "AZURE_SERVICE_BUS_CONNECTION_STRING": "Endpoint=sb://YOUR_NAMESPACE.servicebus.windows.net/;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=YOUR_KEY",
+    "SERVICE_BUS_REPORTS_QUEUE": "reports-queue"
+  }
+}

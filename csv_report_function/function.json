@@ -1,0 +1,13 @@
+{
+  "scriptFile": "__init__.py",
+  "bindings": [
+    {
+      "name": "msg",
+      "type": "serviceBusTrigger",
+      "direction": "in",
+      "queueName": "reports-queue",
+      "connection": "AZURE_SERVICE_BUS_CONNECTION_STRING",
+      "isSessionsEnabled": false
+    }
+  ]
+}
